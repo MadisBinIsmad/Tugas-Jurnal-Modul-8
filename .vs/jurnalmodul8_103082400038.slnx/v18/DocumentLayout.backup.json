@@ -3,8 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\silvi\\Documents\\Kuliah\\Semester 4\\KLP\\Tugas\\jurnalmodul8_103082400038\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4198DA8D-545F-4D3D-82B8-05C1F40D42D8}|jurnalmodul8_103082400038\\jurnalmodul8_103082400038.csproj|c:\\users\\silvi\\documents\\kuliah\\semester 4\\klp\\tugas\\jurnalmodul8_103082400038\\jurnalmodul8_103082400038\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4198DA8D-545F-4D3D-82B8-05C1F40D42D8}|jurnalmodul8_103082400038\\jurnalmodul8_103082400038.csproj|solutionrelative:jurnalmodul8_103082400038\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EF16C5D6-F1C3-6385-D37D-B51F4BDC2A68}|jurnalmodul8_103082400038\\jurnalmodul8_103082400038.csproj|c:\\users\\silvi\\documents\\kuliah\\semester 4\\klp\\tugas\\jurnalmodul8_103082400038\\jurnalmodul8_103082400038\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF16C5D6-F1C3-6385-D37D-B51F4BDC2A68}|jurnalmodul8_103082400038\\jurnalmodul8_103082400038.csproj|solutionrelative:jurnalmodul8_103082400038\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF16C5D6-F1C3-6385-D37D-B51F4BDC2A68}|jurnalmodul8_103082400038\\jurnalmodul8_103082400038.csproj|c:\\users\\silvi\\documents\\kuliah\\semester 4\\klp\\tugas\\jurnalmodul8_103082400038\\jurnalmodul8_103082400038\\bank_transfer_config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EF16C5D6-F1C3-6385-D37D-B51F4BDC2A68}|jurnalmodul8_103082400038\\jurnalmodul8_103082400038.csproj|solutionrelative:jurnalmodul8_103082400038\\bank_transfer_config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF16C5D6-F1C3-6385-D37D-B51F4BDC2A68}|jurnalmodul8_103082400038\\jurnalmodul8_103082400038.csproj|c:\\users\\silvi\\documents\\kuliah\\semester 4\\klp\\tugas\\jurnalmodul8_103082400038\\jurnalmodul8_103082400038\\banktransferconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF16C5D6-F1C3-6385-D37D-B51F4BDC2A68}|jurnalmodul8_103082400038\\jurnalmodul8_103082400038.csproj|solutionrelative:jurnalmodul8_103082400038\\banktransferconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +22,34 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BankTransferConfig.cs",
+              "DocumentMoniker": "C:\\Users\\silvi\\Documents\\Kuliah\\Semester 4\\KLP\\Tugas\\jurnalmodul8_103082400038\\jurnalmodul8_103082400038\\BankTransferConfig.cs",
+              "RelativeDocumentMoniker": "jurnalmodul8_103082400038\\BankTransferConfig.cs",
+              "ToolTip": "C:\\Users\\silvi\\Documents\\Kuliah\\Semester 4\\KLP\\Tugas\\jurnalmodul8_103082400038\\jurnalmodul8_103082400038\\BankTransferConfig.cs",
+              "RelativeToolTip": "jurnalmodul8_103082400038\\BankTransferConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T04:11:44.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "bank_transfer_config.json",
+              "DocumentMoniker": "C:\\Users\\silvi\\Documents\\Kuliah\\Semester 4\\KLP\\Tugas\\jurnalmodul8_103082400038\\jurnalmodul8_103082400038\\bank_transfer_config.json",
+              "RelativeDocumentMoniker": "jurnalmodul8_103082400038\\bank_transfer_config.json",
+              "ToolTip": "C:\\Users\\silvi\\Documents\\Kuliah\\Semester 4\\KLP\\Tugas\\jurnalmodul8_103082400038\\jurnalmodul8_103082400038\\bank_transfer_config.json",
+              "RelativeToolTip": "jurnalmodul8_103082400038\\bank_transfer_config.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-25T04:10:38.398Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,7 +58,7 @@
               "RelativeDocumentMoniker": "jurnalmodul8_103082400038\\Program.cs",
               "ToolTip": "C:\\Users\\silvi\\Documents\\Kuliah\\Semester 4\\KLP\\Tugas\\jurnalmodul8_103082400038\\jurnalmodul8_103082400038\\Program.cs",
               "RelativeToolTip": "jurnalmodul8_103082400038\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-25T04:05:20.597Z",
               "EditorCaption": ""
